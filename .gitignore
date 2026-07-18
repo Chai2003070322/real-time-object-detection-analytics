@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+yolov3.weights
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
